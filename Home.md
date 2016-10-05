@@ -5,4 +5,6 @@ mini2016fall.7z
 
 http://chiamingyen.github.io/kmolab/blog/
 
-https://vimeo.com/185673835
+
+<iframe src="https://vimeo.com/185673835
+" width="500" height="281" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
