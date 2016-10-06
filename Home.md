@@ -5,4 +5,4 @@ mini2016fall.7z
 
 http://chiamingyen.github.io/kmolab/blog/
 
-https://vimeo.com/185673835
+[個人作業網誌](https://40423116.github.io/2016fallcadp_hw/)
