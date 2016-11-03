@@ -7,7 +7,7 @@ http://chiamingyen.github.io/kmolab/blog/
 
 [個人作業網誌](https://40423116.github.io/2016fallcadp_hw/)
 
-在小組倉儲中設定組員為子模組的流程:
+### 在小組倉儲中設定組員為子模組的流程:
 
 git clone 2016fallcadp_ag0 倉儲到近端
 
